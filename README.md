@@ -12,7 +12,7 @@ A Claude Code skill that turns a short app idea into a project built end to end 
 ## Install
 In your project folder:
 ```bash
-npx @fabilier228/create-agent-orchestrator
+npx github:@fabilier228/create-agent-orchestrator # currently works only through gh
 ```
 Or for all projects (`~/.claude/skills`):
 ```bash
