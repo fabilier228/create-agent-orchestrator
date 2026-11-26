@@ -1,0 +1,38 @@
+{
+  "name": "@fabilier228/create-agent-orchestrator",
+  "version": "0.1.0",
+  "description": "Claude Code skill that turns an app idea (markdown) into an agent-orchestrated project: CLAUDE.md, docs (product/tech/workflow), .claude agents and skills, GitHub templates.",
+  "type": "module",
+  "bin": {
+    "create-agent-orchestrator": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "skill"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fabilier228/create-agent-orchestrator.git"
+  },
+  "homepage": "https://github.com/fabilier228/create-agent-orchestrator#readme",
+  "bugs": {
+    "url": "https://github.com/fabilier228/create-agent-orchestrator/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "skill",
+    "agents",
+    "orchestrator",
+    "scaffold",
+    "template"
+  ],
+  "author": "Jakub Kunikowski",
+  "license": "MIT"
+}
